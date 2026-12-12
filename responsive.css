@@ -1,0 +1,81 @@
+/* Responsive layouts */
+@media (max-width: 980px) {
+  :root { --page-pad: 5vw; }
+  .site-header { min-height: 76px; }
+  .primary-nav { gap: 17px; }
+  .nav-link { font-size: 10px; }
+  .hero { gap: 35px; min-height: 560px; }
+  .hero-visual { min-height: 350px; }
+  .hero-note { margin-top: 42px; }
+  .section { padding-top: 85px; padding-bottom: 85px; }
+  .footer-top { gap: 25px; }
+  .visit-section { gap: 6%; }
+}
+@media (max-width: 720px) {
+  :root { --page-pad: 6vw; }
+  .announcement-bar { font-size: 8px; letter-spacing: .15em; }
+  .site-header { min-height: 72px; }
+  .menu-toggle { width: 40px; height: 40px; display: flex; flex-direction: column; justify-content: center; align-items: center; gap: 6px; border: 1px solid var(--line); background: transparent; cursor: pointer; }
+  .menu-toggle span { width: 17px; height: 1px; background: var(--espresso); transition: transform .2s; }
+  .menu-toggle[aria-expanded="true"] span:first-child { transform: translateY(3.5px) rotate(45deg); }
+  .menu-toggle[aria-expanded="true"] span:last-child { transform: translateY(-3.5px) rotate(-45deg); }
+  .primary-nav { position: absolute; top: 100%; left: 0; right: 0; display: none; flex-direction: column; align-items: stretch; gap: 0; padding: 8px var(--page-pad) 20px; background: var(--ivory); border-bottom: 1px solid var(--line); }
+  .primary-nav.is-open { display: flex; }
+  .nav-link { padding: 11px 0; border-bottom: 1px solid var(--line); font-size: 12px; }
+  .nav-link::after { display: none; }
+  .nav-cart { align-self: flex-start; margin-top: 14px; }
+  .hero { grid-template-columns: 1fr; gap: 30px; padding-top: 48px; padding-bottom: 62px; }
+  .hero-copy { padding: 0; }
+  h1 { font-size: clamp(50px, 13vw, 76px); }
+  .hero-description { max-width: 480px; }
+  .hero-note { margin-top: 32px; }
+  .hero-visual { height: 390px; min-height: 0; margin-right: 12px; }
+  .hero-stamp { right: -14px; top: 25px; width: 88px; height: 88px; }
+  .hero-side-label { display: none; }
+  .intro-strip { gap: 13px; min-height: 60px; }
+  .intro-strip p { font-size: 7px; letter-spacing: .12em; }
+  .strip-flower { font-size: 12px; }
+  .section { padding-top: 72px; padding-bottom: 72px; }
+  .section-heading { margin-bottom: 30px; }
+  .featured-grid { grid-template-columns: 1fr 1fr; gap: 28px 15px; }
+  .product-card-offset { margin-top: 0; }
+  .product-card:last-child { grid-column: 1 / -1; width: calc(50% - 8px); }
+  .product-image-wrap { height: 230px; }
+  .product-meta { padding-top: 12px; }
+  .product-meta h3 { font-size: 15px; }
+  .product-meta p { font-size: 8px; }
+  .price { font-size: 10px; }
+  .desktop-link { display: none; }
+  .mobile-link { display: inline-flex; margin-top: 28px; }
+  .category-band { grid-template-columns: 1fr; gap: 45px; padding-top: 75px; padding-bottom: 75px; }
+  .category-list a { min-height: 66px; }
+  .story-preview { grid-template-columns: 1fr; gap: 38px; }
+  .story-image { height: 390px; }
+  .story-copy { max-width: 550px; }
+  .quote-section { padding: 68px 7vw 75px; }
+  .visit-section { grid-template-columns: 1fr; gap: 42px; }
+  .visit-details { padding: 27px; }
+  .footer-top { grid-template-columns: 1fr 1fr; gap: 35px 25px; }
+  .footer-signup { grid-column: 1 / -1; }
+}
+@media (max-width: 420px) {
+  .brand-mark { width: 38px; height: 38px; }
+  .brand-name { font-size: 9px; }
+  .hero-visual { height: 315px; }
+  .hero-actions { gap: 18px; }
+  .button { min-height: 46px; padding: 0 16px; gap: 15px; }
+  .intro-strip { gap: 8px; }
+  .intro-strip p { font-size: 6px; }
+  .featured-grid { grid-template-columns: 1fr; }
+  .product-card:last-child { grid-column: auto; width: 100%; }
+  .product-image-wrap { height: 290px; }
+  .story-image { height: 310px; }
+  .visit-details { grid-template-columns: 1fr 1fr; gap: 25px 12px; padding: 22px 17px; }
+  .footer-top { grid-template-columns: 1fr 1fr; }
+  .footer-brand { grid-column: 1 / -1; }
+  .footer-bottom { flex-wrap: wrap; justify-content: center; padding: 15px 0; text-align: center; }
+  .footer-bottom span:last-child { display: none; }
+}
+@media (prefers-reduced-motion: reduce) {
+  *, *::before, *::after { scroll-behavior: auto !important; transition-duration: .01ms !important; animation-duration: .01ms !important; }
+}
